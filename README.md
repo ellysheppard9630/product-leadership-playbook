@@ -14,76 +14,59 @@ Whether you're leading a Product team, scaling an organization, or simply lookin
 
 # What You'll Find
 
-## 🏗️ Product Operating Model
+## Philosophy
 
-How Product, Engineering, Architecture, Design, and stakeholders work together.
+- [Product Principles](01-philosophy/00-product-principles.md)
 
-Topics include:
+## Operating Model
 
-- Product ownership models
-- PM vs Product Owner responsibilities
-- Product-led vs Engineering-led discovery
-- Portfolio management
-- Decision-making frameworks
-- Governance models
+- [Overview](02-operating-model/00-overview.md)
+- [Product vs. Engineering](02-operating-model/01-product-vs-engineering.md)
+- [Dual-Track Discovery](02-operating-model/02-dual-track-discovery.md)
 
----
+## Product Organization
 
-## 🔍 Product Discovery
+- [Product Manager vs. Product Owner](03-product-organization/00-pm-vs-product-owner.md)
 
-Frameworks for reducing uncertainty before development begins.
+## Discovery
 
-Examples include:
+- [Overview](04-discovery/00-overview.md)
+- [Discovery Framework](04-discovery/01-discovery-framework.md)
+- [Customer Discovery](04-discovery/02-customer-discovery.md)
+- [Technical Discovery](04-discovery/03-technical-discovery.md)
+- [Decision Records](04-discovery/04-decision-records.md)
 
-- Discovery process
-- Customer research
-- Problem validation
-- Technical discovery
-- Requirements gathering
-- Success metrics
+## Delivery
 
----
+- [Overview](05-delivery/00-overview.md)
+- [Roadmap Management](05-delivery/01-roadmap-management.md)
+- [Prioritization](05-delivery/02-prioritization.md)
+- [Backlog Health](05-delivery/03-backlog-health.md)
+- [Release Planning](05-delivery/04-release-planning.md)
+- [Measuring Outcomes](05-delivery/05-measuring-outcomes.md)
 
-## 🚀 Delivery
+## Meetings
 
-How ideas move from discovery into production.
+- [Overview](06-meetings/00-overview.md)
+- [Backlog Health Review](06-meetings/01-backlog-health-review.md)
+- [Delivery Sync](06-meetings/02-delivery-sync.md)
+- [Pre-Refinement](06-meetings/03-pre-refinement.md)
+- [Engineering Refinement](06-meetings/04-engineering-refinement.md)
+- [Project Checkpoint](06-meetings/05-project-checkpoint.md)
+- [Quarterly Planning](06-meetings/06-quarterly-planning.md)
+- [Product Operations Review](06-meetings/07-product-operations-review.md)
+- [Executive Review](06-meetings/08-executive-review.md)
+- [Iteration Planning](06-meetings/09-iteration-planning.md)
 
-Topics include:
+## AI Toolkit
 
-- Roadmap management
-- Backlog health
-- Sprint planning
-- Release planning
-- Product metrics
-- Outcome measurement
+- [Overview](07-ai-toolkit/overview.md)
+- [Building Product Agents](07-ai-toolkit/01-building-product-agents.md)
+- [AI Governance](07-ai-toolkit/02-ai-governance.md)
 
----
+## Templates
 
-## 🤝 Leadership
-
-Resources for building healthy Product organizations.
-
-Topics include:
-
-- Coaching PMs
-- Career development
-- Organizational design
-- Stakeholder communication
-- Executive presentations
-- Building high-performing teams
-
----
-
-## 🤖 AI for Product
-
-Modern Product organizations should leverage AI to eliminate repetitive work and improve decision-making.
-
-This repository focuses on the leadership side of AI adoption.
-
-For prompts, workflows, and reusable AI tools, visit:
-
-➡️ **AI for Product Leaders**
-https://github.com/ellysheppard9630/ai-for-product-leaders
+- [Decision Record Template](08-templates/decision-record-template.md)
 
 ---
 
@@ -99,20 +82,6 @@ Some of the principles that shape this playbook:
 - Measure outcomes over output.
 - Strong relationships outperform perfect processes.
 - AI should amplify Product thinking, not replace it.
-
----
-
-# Repository Roadmap
-
-| Section | Description |
-|---------|-------------|
-| Philosophy | Core beliefs that guide Product decisions |
-| Operating Model | Team structure, ownership, and governance |
-| Discovery | Research, validation, and planning |
-| Delivery | Roadmaps, execution, and measurement |
-| Leadership | Coaching, communication, and organizational design |
-| AI Toolkit | Integrating AI into Product workflows |
-| Templates | Reusable documents and frameworks |
 
 ---
 

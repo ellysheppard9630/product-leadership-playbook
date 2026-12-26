@@ -1,83 +1,68 @@
-# Delivery Sync
+# Pre-Refinement
 
-Delivery Sync is a weekly coordination meeting between Product and Engineering leadership.
+Pre-Refinement is a working session between Product and Engineering leadership that occurs before backlog refinement.
 
-Its purpose is to ensure work moves smoothly through the delivery pipeline by identifying dependencies, removing blockers, and coordinating upcoming initiatives.
+Its purpose is to ensure upcoming work is ready for Engineering before it reaches the broader development team.
 
-Unlike Backlog Health Review, this meeting is not about deciding what work should be prioritized.
+Rather than spending refinement discovering missing information, identifying technical spikes, or debating whether work is ready, those conversations happen here.
 
-Unlike Refinement, this meeting is not about implementation.
-
-Delivery Sync exists to coordinate the transition from Product planning into Engineering execution.
+The result is shorter, more productive refinement sessions and fewer interruptions during development.
 
 ---
 
 # Purpose
 
-Delivery Sync answers one question:
+Pre-Refinement exists to answer one question:
 
-> **Is the work moving through our delivery pipeline without unnecessary friction?**
+> **Is this work ready to bring to the Engineering team?**
 
-The meeting focuses on coordination, communication, and readiness.
+The meeting focuses on removing uncertainty before implementation begins.
 
----
+Typical discussion includes:
 
-# Ownership
-
-Delivery Sync is jointly owned by Product and Engineering.
-
-Product owns:
-
-- Business priorities
-- Discovery progress
-- Customer commitments
-
-Engineering owns:
-
-- Technical readiness
-- Delivery risks
-- Capacity planning
+- Discovery completeness
+- Technical unknowns
+- Story readiness
+- Required spikes
 - Dependencies
-
-Both organizations share responsibility for ensuring work flows efficiently.
+- Acceptance criteria
+- Engineering concerns
 
 ---
 
 # Objectives
 
-During each meeting the team should:
+During each session the team should:
 
-- Review upcoming initiatives
-- Coordinate Product and Engineering priorities
+- Review upcoming work
+- Validate discovery is complete
+- Identify technical questions
+- Determine whether engineering spikes are required
+- Confirm acceptance criteria are sufficient
 - Identify cross-team dependencies
-- Surface delivery risks
-- Discuss customer commitments
-- Review engineering concerns
-- Prepare work for Pre-Refinement
+- Decide whether work is ready for Refinement
 
-The objective is alignment—not status reporting.
+The objective is preparation—not estimation.
 
 ---
 
 # Typical Attendees
 
-Required
+Required:
 
 - Product Manager
+- Product Owner (if applicable)
 - Engineering Manager
 
-Recommended
+Optional:
 
-- Product Owner
 - Technical Lead
-
-Optional
-
 - Architect
-- QA Lead
-- UX
+- UX Designer
 
-Attendance should remain small enough to enable decisions.
+The broader Engineering team should not attend this meeting.
+
+Their time is better spent once the work has already been prepared.
 
 ---
 
@@ -85,191 +70,186 @@ Attendance should remain small enough to enable decisions.
 
 Weekly
 
-Schedule Delivery Sync after Backlog Health Review and before Pre-Refinement.
-
-This ensures Product has already established priorities before coordinating with Engineering.
+Ideally one or two days before Refinement.
 
 ---
 
 # Typical Agenda
 
-## Review Upcoming Initiatives
+## Review Upcoming Stories
 
-Discuss work expected to enter delivery over the next several weeks.
+Walk through each upcoming initiative.
 
-Review:
+Discuss:
 
 - Business objective
-- Current status
-- Target timeline
-- Discovery progress
+- Customer problem
+- Expected outcome
+- Discovery findings
 
-The focus is preparing—not estimating.
+The focus is understanding—not implementation.
+
+---
+
+## Validate Story Readiness
+
+Ask:
+
+- Is the problem clearly defined?
+- Is discovery complete?
+- Are success metrics identified?
+- Are acceptance criteria sufficient?
+- Are open questions documented?
+
+If the answer is no, determine what work remains before Refinement.
+
+---
+
+## Identify Technical Discovery
+
+Engineering should identify areas requiring additional investigation.
+
+Examples:
+
+- Architecture spikes
+- Performance testing
+- API research
+- Dependency analysis
+- Security review
+
+Not every unknown should be solved during Refinement.
 
 ---
 
 ## Review Dependencies
 
-Identify:
-
-- Cross-team work
-- Shared components
-- Vendor dependencies
-- Infrastructure work
-- Customer activities
-
-Resolving dependencies early prevents delivery delays later.
-
----
-
-## Discuss Delivery Risks
-
-Engineering should highlight:
-
-- Capacity concerns
-- Technical uncertainty
-- Resource constraints
-- Architecture discussions
-- Potential schedule impacts
-
-The objective is transparency, not escalation.
-
----
-
-## Review Customer Commitments
-
 Discuss:
 
-- Customer expectations
-- Funded work
-- Regulatory deadlines
-- Executive commitments
+- Other engineering teams
+- Vendors
+- Infrastructure
+- Customer activities
+- Platform work
 
-Ensure delivery plans remain aligned with business commitments.
+Dependencies identified early create fewer surprises later.
 
 ---
 
-## Confirm Readiness
+## Decide Readiness
 
-Determine whether each initiative is ready to move into Pre-Refinement.
+Each initiative should leave the meeting with one of three outcomes:
 
-Possible outcomes include:
+✅ Ready for Refinement
 
-- Ready
-- Needs additional discovery
-- Waiting on dependency
-- Deferred
+Discovery is complete.
+
+Engineering has enough context.
+
+---
+
+🟡 Needs Additional Discovery
+
+Product or Engineering must complete additional work before Refinement.
+
+---
+
+⏸ Defer
+
+The initiative is not yet ready and should return to the backlog until additional information becomes available.
 
 ---
 
 # Inputs
 
-Typical meeting inputs include:
+Typical inputs include:
 
-- Product Roadmap
-- Backlog priorities
 - Decision Records
-- Discovery updates
-- Customer commitments
+- Discovery documents
+- Customer feedback
+- Roadmap priorities
 - Engineering recommendations
-- Dependency tracking
+- Architecture notes
+- UX designs (when applicable)
 
 ---
 
 # Outputs
 
-Each Delivery Sync should produce:
+Every Pre-Refinement meeting should produce:
 
-- Updated delivery priorities
+- Stories ready for Refinement
+- Discovery action items
+- Engineering spikes
+- Updated acceptance criteria
 - Identified dependencies
-- Assigned follow-up actions
-- Risk mitigation plans
-- Work approved for Pre-Refinement
+- Clear ownership of follow-up work
 
-The meeting should increase confidence that upcoming work can move smoothly into Engineering.
+The goal is for Refinement to become a confirmation meeting rather than a discovery meeting.
 
 ---
 
 # AI Can Help
 
-AI can assist Delivery Sync by:
+AI can prepare Pre-Refinement by:
 
-- Summarizing project status
-- Highlighting dependency changes
-- Identifying blocked initiatives
-- Drafting meeting agendas
-- Capturing decisions
-- Generating follow-up actions
-- Producing executive summaries
+- Reviewing Decision Records
+- Drafting acceptance criteria
+- Identifying missing requirements
+- Summarizing discovery work
+- Highlighting technical risks
+- Identifying duplicate stories
+- Suggesting clarifying questions
 
-AI should reduce coordination overhead while leaving planning decisions to the team.
+AI should reduce preparation effort—not replace Product or Engineering judgment.
 
 ---
 
 # Common Mistakes
 
-## Turning It Into a Status Meeting
+## Turning It Into Refinement
 
-Participants should already know project status.
+This meeting exists to prepare for Refinement—not replace it.
 
-The meeting exists to solve coordination problems—not report progress.
-
----
-
-## Discussing Implementation
-
-Technical design belongs in Engineering Refinement.
-
-Delivery Sync focuses on preparing work—not determining how it will be built.
+Avoid discussing estimates or implementation details.
 
 ---
 
-## Reprioritizing the Backlog
+## Bringing the Entire Engineering Team
 
-Major prioritization decisions belong in Backlog Health Review.
+The purpose is to resolve leadership-level questions before involving the full team.
 
-Delivery Sync assumes priorities have already been established.
+Respect Engineering's time.
 
 ---
 
-## Inviting Too Many People
+## Skipping Discovery
 
-The meeting should remain small enough to make decisions quickly.
+If significant customer or technical questions remain, the work is not ready.
 
-Broader communication can happen afterward.
+Discovery should happen before Refinement—not during it.
+
+---
+
+## Trying to Perfect Every Story
+
+Stories do not need every answer.
+
+They need enough clarity for meaningful discussion during Refinement.
 
 ---
 
 # Success Measures
 
-Delivery Sync is successful when:
+A successful Pre-Refinement meeting results in:
 
-- Product and Engineering remain aligned.
-- Dependencies are identified early.
-- Delivery risks are addressed before they become blockers.
-- Work flows smoothly into Pre-Refinement.
-- Engineering receives a steady pipeline of prepared work.
+- Shorter Refinement sessions
+- Fewer Engineering questions during implementation
+- Better prepared stories
+- Earlier identification of technical risks
+- Reduced rework
+- Higher confidence entering development
 
-The meeting succeeds when teams spend less time reacting to delivery issues and more time building valuable products.
-
----
-
-# Relationship to Other Meetings
-
-| Backlog Health Review | Delivery Sync |
-|------------------------|---------------|
-| Decide what enters the pipeline | Coordinate how work moves through the pipeline |
-| Product-led | Joint Product & Engineering |
-| Prioritize investments | Coordinate delivery |
-| Review discovery | Review readiness and dependencies |
-
-| Delivery Sync | Pre-Refinement |
-|---------------|----------------|
-| Coordinate upcoming work | Validate business readiness |
-| Review dependencies | Resolve remaining questions |
-| Cross-functional planning | Product-led preparation |
-
-Each meeting builds upon the previous one, creating a continuous flow from discovery to delivery.
+The meeting succeeds when Engineering spends less time asking "What are we building?" and more time discussing "What's the best way to build it?"
 
 ---
 
@@ -277,10 +257,10 @@ Each meeting builds upon the previous one, creating a continuous flow from disco
 
 | Category | Recommendation |
 |-----------|----------------|
-| **Purpose** | Coordinate Product and Engineering before work enters implementation |
-| **Owner** | Product Manager & Engineering Manager |
-| **Facilitator** | Product Manager |
-| **Attendees** | Product Manager, Engineering Manager, Product Owner, Tech Lead (recommended) |
+| **Purpose** | Prepare work before Refinement |
+| **Owner** | Product Manager |
+| **Facilitator** | Product Manager or Product Owner |
+| **Attendees** | Product Manager, Product Owner, Engineering Manager, Tech Lead (optional) |
 | **Cadence** | Weekly |
 | **Duration** | 30–45 minutes |
-| **Primary Outputs** | Coordinated priorities, resolved dependencies, delivery actions, work ready for Pre-Refinement |
+| **Primary Outputs** | Ready stories, engineering spikes, discovery actions, updated acceptance criteria |

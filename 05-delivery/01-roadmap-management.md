@@ -62,7 +62,7 @@ Instead of organizing a roadmap by features, organize it around outcomes.
 
 Examples include:
 
-- Improve Pricebook Performance
+- Improve Search Performance
 - Modernize Platform Architecture
 - Simplify Customer Onboarding
 - Increase API Adoption

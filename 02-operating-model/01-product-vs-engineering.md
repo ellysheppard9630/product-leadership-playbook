@@ -152,7 +152,7 @@ Instead of:
 
 Focus on:
 
-> "Customers need pricing updates to reach stores within five minutes."
+> "Customers need order updates to appear within five minutes."
 
 ---
 

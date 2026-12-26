@@ -192,21 +192,8 @@ The objective is to remove more friction.
 
 # What's Covered in This Section
 
-The following chapters explore practical ways AI can improve Product organizations.
-
-Topics include:
-
-- AI-First Product Management
-- Personal AI Stack
-- Team AI Workflows
-- AI for Discovery
-- AI for Delivery
-- AI for Leadership
-- Building Product Agents
-- AI Governance
-- Recommended Tools
-
-Each chapter focuses on helping Product teams work more effectively while preserving clear ownership and accountability.
+- [Building Product Agents](01-building-product-agents.md): when to build an agent, how to design it and how to test it
+- [AI Governance](02-ai-governance.md): what AI may see, what it may do and who is accountable
 
 ---
 

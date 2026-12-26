@@ -214,7 +214,7 @@ Most importantly, they shift the focus away from writing large specifications an
 
 | Section | Example |
 |---------|---------|
-| Problem | Pricebook updates take several hours to reach stores during peak processing. |
+| Problem | Large report exports take several hours to finish during busy periods. |
 | Decision | Implement Engineering-led discovery to evaluate asynchronous processing. |
 | Alternatives | Optimize current process, introduce queueing, redesign architecture. |
 | Assumptions | Existing infrastructure can support distributed processing. |
