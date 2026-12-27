@@ -116,6 +116,7 @@ The following chapters explore the delivery process in more detail.
 - Backlog Health
 - Release Planning
 - Measuring Outcomes
+- Launch Decisions
 
 Together, these practices create a delivery process that emphasizes customer value, transparency, and continuous improvement.
 

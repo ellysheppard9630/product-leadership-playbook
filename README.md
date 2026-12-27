@@ -44,6 +44,7 @@ Whether you're leading a Product team, scaling an organization, or simply lookin
 - [Backlog Health](05-delivery/03-backlog-health.md)
 - [Release Planning](05-delivery/04-release-planning.md)
 - [Measuring Outcomes](05-delivery/05-measuring-outcomes.md)
+- [Launch Decisions](05-delivery/06-launch-decisions.md)
 
 ## Meetings
 
